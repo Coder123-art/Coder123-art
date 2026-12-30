@@ -73,8 +73,8 @@ I enjoy experimenting, understanding how things work, and improving step by step
 ## 📊 GitHub Snapshot
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Coder123-art&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" alt="GitHub statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Coder123-art&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Most used programming languages" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=Coder123-art&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" alt="GitHub statistics" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Coder123-art&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Most used programming languages" />
   <br/>
   <img src="https://streak-stats.demolab.com?user=Coder123-art&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
 </div>
