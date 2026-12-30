@@ -1,16 +1,42 @@
-## Hi there 👋
 
-<!--
-**Coder123-art/Coder123-art** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hey there! 👋
 
-Here are some ideas to get you started:
+### Cybersecurity | AI/ML | Web Development
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a student building my technical foundations, with **Cybersecurity** as my primary focus.
+
+I'm also exploring Artificial Intelligence and Machine Learning, while using Web Development to create useful and practical projects.
+
+I believe in learning by building, understanding the technology behind my work, and continuously improving.
+
+---
+
+## 🎯 Current Focus
+
+- 🔐 **Cybersecurity** — Exploring security concepts and developing foundational knowledge.
+- 🤖 **AI & Machine Learning** — Learning the fundamentals and exploring practical applications.
+- 🌐 **Web Development** — Creating clean and useful web experiences.
+- 🎮 **Game Development** — Exploring Godot as a personal hobby.
+
+---
+
+## 📚 Currently Learning
+
+- Programming and problem-solving
+- Cybersecurity fundamentals
+- Artificial Intelligence and Machine Learning
+- Web development
+
+---
+
+## 🚀 My Approach
+
+- Understand the technology before claiming proficiency.
+- Build and experiment with practical projects.
+- Test, document and improve my work.
+- Keep learning and developing new skills.
+
+---
+
+*Learning. Building. Improving.*
+
